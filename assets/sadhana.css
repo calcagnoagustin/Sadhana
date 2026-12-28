@@ -87,3 +87,5 @@ section.s-azul{background:#1b6291;color:#fff}section.s-azul .eyebrow{color:#FFD9
 .clientes.neg span{background:var(--hondo);color:#fff;border-color:var(--hondo)}.clientes.neg span small{color:#C9D8E3}
 .yo{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.9);display:block;margin:0 auto 20px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
 .firma{margin:26px auto 0;font-weight:600;color:#fff}
+h3.sub{font-size:26px;font-weight:800;margin:54px 0 0}
+.grid.c2s{display:grid;gap:22px;margin-top:22px}@media(min-width:900px){.grid.c2s{grid-template-columns:1fr 1fr;max-width:860px}}
